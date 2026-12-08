@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 
 # One sentence that makes a stranger smile.
